@@ -1,0 +1,122 @@
+{
+  "name": "dubai-two-airports-weather",
+  "title": "Which Dubai airport is hotter at dawn and in the afternoon?",
+  "description": "Dubai International was warmer at 06:00 and Al Maktoum International warmer at 14:00 on 1,994 of 3,584 days with all four readings in 2016–2025. These two weather stations represent their own sites. Missing reports, rounding and different site conditions limit comparisons. The observations do not identify a cause.",
+  "homepage": "https://github.com/taza-ae/dubai-two-airports-weather",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-two-airports-weather/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Sample label, see METHOD.md"
+          },
+          {
+            "name": "hour",
+            "type": "integer",
+            "description": "Dubai local hour, 0 to 23"
+          },
+          {
+            "name": "possible",
+            "type": "integer",
+            "description": "Dates in selection"
+          },
+          {
+            "name": "pairs",
+            "type": "integer",
+            "description": "Dates with both temperatures"
+          },
+          {
+            "name": "dxb_c",
+            "type": "number",
+            "description": "Mean DXB temperature in °C"
+          },
+          {
+            "name": "dwc_c",
+            "type": "number",
+            "description": "Mean DWC temperature in °C"
+          },
+          {
+            "name": "gap_c",
+            "type": "number",
+            "description": "Mean DXB minus DWC in °C"
+          },
+          {
+            "name": "median_gap_c",
+            "type": "number",
+            "description": "Median DXB minus DWC in °C"
+          },
+          {
+            "name": "dxb_higher",
+            "type": "integer",
+            "description": "DXB warmer, dates"
+          },
+          {
+            "name": "equal",
+            "type": "integer",
+            "description": "Temperatures tied, dates"
+          },
+          {
+            "name": "dwc_higher",
+            "type": "integer",
+            "description": "DWC warmer, dates"
+          },
+          {
+            "name": "dxb_ge30",
+            "type": "integer",
+            "description": "DXB at least 30 °C, dates"
+          },
+          {
+            "name": "dwc_ge30",
+            "type": "integer",
+            "description": "DWC at least 30 °C, dates"
+          },
+          {
+            "name": "dxb_directions",
+            "type": "integer",
+            "description": "DXB usable wind directions"
+          },
+          {
+            "name": "dxb_west_north",
+            "type": "integer",
+            "description": "DXB directions 270–360°"
+          },
+          {
+            "name": "dwc_directions",
+            "type": "integer",
+            "description": "DWC usable wind directions"
+          },
+          {
+            "name": "dwc_west_north",
+            "type": "integer",
+            "description": "DWC directions 270–360°"
+          }
+        ]
+      }
+    },
+    {
+      "name": "switches",
+      "path": "switches.csv",
+      "format": "csv"
+    }
+  ]
+}

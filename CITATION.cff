@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "Which Dubai airport is hotter at dawn and in the afternoon?"
+abstract: "Dubai International was warmer at 06:00 and Al Maktoum International warmer at 14:00 on 1,994 of 3,584 days with all four readings in 2016–2025. These two weather stations represent their own sites. Missing reports, rounding and different site conditions limit comparisons. The observations do not identify a cause. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-two-airports-weather"
+url: "https://github.com/taza-ae/dubai-two-airports-weather"
+license: MIT
+keywords: ["Dubai", "data journalism", "airports", "temperature", "wind", "NOAA"]

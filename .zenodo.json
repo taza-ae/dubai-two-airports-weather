@@ -1,0 +1,31 @@
+{
+  "title": "Which Dubai airport is hotter at dawn and in the afternoon?",
+  "description": "<p><strong>Dubai International was warmer at 06:00 and Al Maktoum International warmer at 14:00 on 1,994 of 3,584 days with all four readings in 2016–2025.</strong></p><p>At 06:00 the mean temperature at Dubai International was 3.06 °C higher. At 14:00 Al Maktoum was 0.99 °C warmer.</p><p>2016–2025. Match quality-code 1 temperatures at the same local hour at DXB and DWC. Count a reversal only when both hours are present on the same date and the warmer site changes from DXB to DWC.</p><p>These two weather stations represent their own sites. Missing reports, rounding and different site conditions limit comparisons. The observations do not identify a cause.</p><p>576 rows, 1 supporting table, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-two-airports-weather\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-two-airports-weather\">Research and sources</a></p><p>في ١٬٩٩٤ يوماً من أصل ٣٬٥٨٤ يوماً بين ٢٠١٦ و٢٠٢٥، كان مطار دبي الدولي أدفأ عند السادسة صباحاً ومطار آل مكتوم الدولي أدفأ عند الثانية ظهراً.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from NOAA NCEI GHCNh. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-two-airports-weather/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "airports",
+    "temperature",
+    "wind",
+    "NOAA"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-two-airports-weather",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

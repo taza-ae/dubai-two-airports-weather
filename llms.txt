@@ -1,0 +1,24 @@
+# Which Dubai airport is hotter at dawn and in the afternoon?
+
+> Dubai International was warmer at 06:00 and Al Maktoum International warmer at 14:00 on 1,994 of 3,584 days with all four readings in 2016–2025.
+
+2016–2025
+
+At 06:00 the mean temperature at Dubai International was 3.06 °C higher. At 14:00 Al Maktoum was 0.99 °C warmer.
+
+Match quality-code 1 temperatures at the same local hour at DXB and DWC. Count a reversal only when both hours are present on the same date and the warmer site changes from DXB to DWC.
+
+These two weather stations represent their own sites. Missing reports, rounding and different site conditions limit comparisons. The observations do not identify a cause.
+
+في ١٬٩٩٤ يوماً من أصل ٣٬٥٨٤ يوماً بين ٢٠١٦ و٢٠٢٥، كان مطار دبي الدولي أدفأ عند السادسة صباحاً ومطار آل مكتوم الدولي أدفأ عند الثانية ظهراً.
+
+## Citation
+Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://github.com/taza-ae/dubai-two-airports-weather/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-two-airports-weather)
+- [Method](https://github.com/taza-ae/dubai-two-airports-weather/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-two-airports-weather/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-two-airports-weather)

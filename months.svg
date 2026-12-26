@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700" role="img" aria-labelledby="title desc">
+<title id="title">September has the most days that switch</title><desc id="desc">Share of paired days with DXB warmer at 06:00 and DWC warmer at 14:00, by month.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43" font-size="17" fill="#006d68" text-anchor="start" font-weight="700">DUBAI     /     86,539 PAIRED TEMPERATURES     •     2016–2025</text>
+<text x="44.00" y="95" font-size="37" fill="#132f3a" text-anchor="start" font-weight="700">September has the most days that switch</text>
+<text x="44.00" y="133" font-size="21" fill="#465e68" text-anchor="start" font-weight="400">Share of paired days with DXB warmer at 06:00 and DWC warmer at 14:00, by month.</text>
+<rect x="105.00" y="531.00" width="892.00" height="1" fill="#cbd8d8"/>
+<text x="87.00" y="537" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">0%</text>
+<rect x="105.00" y="446.00" width="892.00" height="1" fill="#cbd8d8"/>
+<text x="87.00" y="452" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">25%</text>
+<rect x="105.00" y="361.00" width="892.00" height="1" fill="#cbd8d8"/>
+<text x="87.00" y="367" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">50%</text>
+<rect x="105.00" y="276.00" width="892.00" height="1" fill="#cbd8d8"/>
+<text x="87.00" y="282" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">75%</text>
+<rect x="105.00" y="191.00" width="892.00" height="1" fill="#cbd8d8"/>
+<text x="87.00" y="197" font-size="18" fill="#465e68" text-anchor="end" font-weight="400">100%</text>
+<rect x="119.00" y="465.45" width="50.00" height="65.552" fill="#006d68"/>
+<text x="144.00" y="453" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">19.3%</text>
+<text x="144.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Jan</text>
+<rect x="193.00" y="420.94" width="50.00" height="110.05799999999999" fill="#006d68"/>
+<text x="218.00" y="409" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">32.4%</text>
+<text x="218.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Feb</text>
+<rect x="267.00" y="342.88" width="50.00" height="188.12199999999999" fill="#006d68"/>
+<text x="292.00" y="331" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">55.3%</text>
+<text x="292.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Mar</text>
+<rect x="341.00" y="319.93" width="50.00" height="211.072" fill="#006d68"/>
+<text x="366.00" y="308" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">62.1%</text>
+<text x="366.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Apr</text>
+<rect x="415.00" y="293.65" width="50.00" height="237.354" fill="#006d68"/>
+<text x="440.00" y="282" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">69.8%</text>
+<text x="440.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">May</text>
+<rect x="489.00" y="274.57" width="50.00" height="256.428" fill="#006d68"/>
+<text x="514.00" y="263" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">75.4%</text>
+<text x="514.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Jun</text>
+<rect x="563.00" y="276.85" width="50.00" height="254.15" fill="#006d68"/>
+<text x="588.00" y="265" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">74.8%</text>
+<text x="588.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Jul</text>
+<rect x="637.00" y="268.69" width="50.00" height="262.31" fill="#006d68"/>
+<text x="662.00" y="257" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">77.2%</text>
+<text x="662.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Aug</text>
+<rect x="711.00" y="252.17" width="50.00" height="278.834" fill="#bb461e"/>
+<text x="736.00" y="240" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">82.0%</text>
+<text x="736.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Sep</text>
+<rect x="785.00" y="300.96" width="50.00" height="230.04399999999998" fill="#006d68"/>
+<text x="810.00" y="289" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">67.7%</text>
+<text x="810.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Oct</text>
+<rect x="859.00" y="423.02" width="50.00" height="107.98400000000001" fill="#006d68"/>
+<text x="884.00" y="411" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">31.8%</text>
+<text x="884.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Nov</text>
+<rect x="933.00" y="465.69" width="50.00" height="65.31400000000001" fill="#006d68"/>
+<text x="958.00" y="454" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="700">19.2%</text>
+<text x="958.00" y="565" font-size="20" fill="#132f3a" text-anchor="middle" font-weight="400">Dec</text>
+<text x="44.00" y="615" font-size="20" fill="#465e68" text-anchor="start" font-weight="400">The same day must have four readings. Equal temperatures count as no switch.</text>
+<rect x="44.00" y="643.00" width="952.00" height="1" fill="#cbd8d8"/>
+<text x="44.00" y="675" font-size="17" fill="#465e68" text-anchor="start" font-weight="400">NOAA NCEI GHCNh · Dubai International and Al Maktoum International</text>
+<text x="996.00" y="675" font-size="19" fill="#006d68" text-anchor="end" font-weight="700">Taza · taza.ae</text>
+</g></svg>

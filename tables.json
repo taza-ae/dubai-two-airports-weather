@@ -1,0 +1,40 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 576,
+    "fields": [
+      "period",
+      "hour",
+      "possible",
+      "pairs",
+      "dxb_c",
+      "dwc_c",
+      "gap_c",
+      "median_gap_c",
+      "dxb_higher",
+      "equal",
+      "dwc_higher",
+      "dxb_ge30",
+      "dwc_ge30",
+      "dxb_directions",
+      "dxb_west_north",
+      "dwc_directions",
+      "dwc_west_north"
+    ]
+  },
+  {
+    "name": "switches",
+    "path": "switches.csv",
+    "rows": 648,
+    "fields": [
+      "period",
+      "morning_hour",
+      "afternoon_hour",
+      "minimum_gap_c",
+      "paired_days",
+      "switches",
+      "switch_pct"
+    ]
+  }
+]
