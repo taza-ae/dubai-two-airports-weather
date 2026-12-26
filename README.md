@@ -2,7 +2,7 @@
 
 # Which Dubai airport is hotter at dawn and in the afternoon?
 
-**2016–2025** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669655.svg)](https://doi.org/10.5281/zenodo.25669655) &nbsp; **2016–2025** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-two-airports-weather) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -125,7 +125,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="Which Dubai airport is hotter at dawn and in the afternoon?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://github.com/taza-ae/dubai-two-airports-weather/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://doi.org/10.5281/zenodo.25669655
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 

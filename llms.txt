@@ -13,7 +13,7 @@ These two weather stations represent their own sites. Missing reports, rounding 
 في ١٬٩٩٤ يوماً من أصل ٣٬٥٨٤ يوماً بين ٢٠١٦ و٢٠٢٥، كان مطار دبي الدولي أدفأ عند السادسة صباحاً ومطار آل مكتوم الدولي أدفأ عند الثانية ظهراً.
 
 ## Citation
-Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://github.com/taza-ae/dubai-two-airports-weather/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://doi.org/10.5281/zenodo.25669655
 - [Full study](https://github.com/taza-ae/dubai-two-airports-weather)
 - [Method](https://github.com/taza-ae/dubai-two-airports-weather/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-two-airports-weather/blob/main/NOTICE.md)

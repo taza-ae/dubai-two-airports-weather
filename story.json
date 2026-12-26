@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-two-airports-weather",
-  "credit": "Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://github.com/taza-ae/dubai-two-airports-weather/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Which Dubai airport is hotter at dawn and in the afternoon?” v1.0.0. Data from NOAA NCEI GHCNh. https://doi.org/10.5281/zenodo.25669655",
   "provider": "NOAA NCEI GHCNh",
   "license": "CC BY 4.0",
   "terms": "https://github.com/taza-ae/dubai-two-airports-weather/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"Which Dubai airport is hotter at dawn and in the afternoon?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-two-airports-weather/blob/main/METHOD.md",
   "headline": "Dubai International was warmer at 06:00 and Al Maktoum International warmer at 14:00 on 1,994 of 3,584 days with all four readings in 2016–2025.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669655",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-two-airports-weather/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-two-airports-weather/blob/main/study.ipynb",
   "supplementary_tables": [
